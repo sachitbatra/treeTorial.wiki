@@ -1,4 +1,4 @@
-# Welcome to the treeTorial!
+# treeTorial
 ## Binary Tree Visualization (Header File)
 ![](https://github.com/sachitbatra/treeTorial/blob/master/Binary%20Search%20Tree.png)
 
