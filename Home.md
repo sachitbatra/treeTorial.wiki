@@ -10,5 +10,3 @@
 
 ## In Order Traversal Visualization
 ![](https://github.com/sachitbatra/treeTorial/blob/master/InOrder.gif)
-
-### Inorder and Preorder visualization codes try to explain the recursive algorithms by showing the nodes present in the system stack using seperate color(red).
